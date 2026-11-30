@@ -1,0 +1,20 @@
+[
+  {
+    "customer_id": "C100",
+    "name": "Ana Lopez",
+    "tier": "GOLD",
+    "city": "Guadalajara"
+  },
+  {
+    "customer_id": "C101",
+    "name": "Carlos Ruiz",
+    "tier": "SILVER",
+    "city": "Zapopan"
+  },
+  {
+    "customer_id": "C102",
+    "name": "Maria Diaz",
+    "tier": "BRONZE",
+    "city": "Tlaquepaque"
+  }
+]
